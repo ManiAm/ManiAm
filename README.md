@@ -84,6 +84,10 @@ A reference covering the Trusted Platform Module — its internal architecture, 
 
 HSM fundamentals, real-world use cases, and hands-on HSM setup for cryptographic key management and Secure Boot signing.
 
+### [Secure Device Provisioning](https://github.com/ManiAm/secure-device-provisioning)
+
+Explains how network operators securely provision devices at scale using OpenConfig BootZ, EnrollZ, and AttestZ — from factory-fresh hardware to a fully attested, production-ready state.
+
 ### [Soft-Seal](https://github.com/ManiAm/Soft-Seal)
 
 A host-bound secret-sealing tool that derives encryption keys from a machine's identity so secrets stay usable only on that specific host while storing only the encrypted data.
