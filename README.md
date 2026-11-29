@@ -72,6 +72,13 @@ A hands-on lab for learning hash functions and hash tables with multiple hash im
 
 *(Coming soon)*
 
+### [Soft-Seal](https://github.com/ManiAm/Soft-Seal)
+
+A host-bound secret-sealing tool that derives encryption keys from a machine's identity so secrets stay usable only on that specific host while storing only the encrypted data.
+
+
+## Platform Trust and Integrity
+
 ### [Secure Boot](https://github.com/ManiAm/secure-boot)
 
 A hands-on guide to UEFI Secure Boot — the firmware-level security feature that prevents unauthorized code from running during the boot process.
@@ -91,10 +98,6 @@ HSM fundamentals, real-world use cases, and hands-on HSM setup for cryptographic
 ### [Secure Device Provisioning](https://github.com/ManiAm/secure-device-provisioning)
 
 Explains how network operators securely provision devices at scale using OpenConfig BootZ, EnrollZ, and AttestZ — from factory-fresh hardware to a fully attested, production-ready state.
-
-### [Soft-Seal](https://github.com/ManiAm/Soft-Seal)
-
-A host-bound secret-sealing tool that derives encryption keys from a machine's identity so secrets stay usable only on that specific host while storing only the encrypted data.
 
 
 ## Virtualization
