@@ -2,7 +2,7 @@
 
 A collection of networking, infrastructure, and AI projects running across a Raspberry Pi cluster, virtual labs, and physical switches.
 
-[![Homelab blog](https://img.shields.io/badge/homelab-blog-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://blog.homelabtech.dev/content/)
+[![Homelab blog](pics/homelab-blog-badge.svg)](https://blog.homelabtech.dev/content/)
 
 
 ## Systems Foundations
