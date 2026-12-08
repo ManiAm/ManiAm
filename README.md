@@ -43,6 +43,17 @@ A hands-on primer on Bash — covering shell fundamentals, scripting patterns, p
 A comparative guide to build systems — Make, CMake, and Bazel — covering dependency models, build graphs, caching, and when to use each.
 
 
+## System Programming
+
+### [C Language](https://github.com/ManiAm/primer-c)
+
+*(Coming soon)*
+
+### [C++ Language](https://github.com/ManiAm/primer-cpp)
+
+*(Coming soon)*
+
+
 ## CI/CD and Build Tooling
 
 ### [Primes-CPP](https://github.com/ManiAm/primes-cpp)
@@ -291,21 +302,29 @@ A structured reference for Redis — covering data types, persistence, transacti
 
 ## Web and API Infrastructure
 
-### [Network Programming](xxx)
+### [Hypertext Transfer Protocol](https://github.com/ManiAm/hypertext-transfer-protocol)
 
-*(Coming soon)*
+A beginner-friendly guide to HTTP: how the Web works, how messages flow, and how caching, authentication, and security fit together.
 
-### [Web Servers](xxx)
+### [Web Infrastructure](https://github.com/ManiAm/web-infrastructure)
 
-*(Coming soon)*
+A guide to web server architecture — how servers, gateway interfaces, reverse proxies, and load balancers work together to deliver web applications and web services.
 
-### [Web Frameworks](xxx)
+### [Web Applications](xxx)
 
 *(Coming soon)*
 
 ### [Web APIs](xxx)
 
 *(Coming soon)*
+
+### [Network Programming](xxx)
+
+*(Coming soon)*
+
+### [Rate-Limiter](https://github.com/ManiAm/rate-limiter)
+
+A demonstration and comparison of different rate-limiting algorithms (token bucket, leaky bucket, fixed window, sliding window, etc.) with easy-to-use decorators and middleware for applying limits to Flask endpoints.
 
 
 ## Messaging and Microservices
@@ -336,10 +355,6 @@ A microservice-based web application that enables users to upload video files an
 ### [DataSpider](https://github.com/ManiAm/DataSpider)
 
 A distributed web scraping platform that uses gRPC for task submission, Celery for asynchronous task processing, and Elasticsearch for indexing scraped content. Supports real-time content search.
-
-### [Rate-Limiter](https://github.com/ManiAm/rate-limiter)
-
-A demonstration and comparison of different rate-limiting algorithms (token bucket, leaky bucket, fixed window, sliding window, etc.) with easy-to-use decorators and middleware for applying limits to Flask endpoints.
 
 
 ## Media Applications
