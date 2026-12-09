@@ -53,6 +53,10 @@ A comparative guide to build systems — Make, CMake, and Bazel — covering dep
 
 *(Coming soon)*
 
+### [Network Programming](xxx)
+
+*(Coming soon)*
+
 
 ## CI/CD and Build Tooling
 
@@ -120,10 +124,6 @@ A hands-on primer covering virtualization from hardware hypervisors and QEMU to 
 ### [QEMU-LabNet](https://github.com/ManiAm/qemu-labnet)
 
 A cross-architecture virtualization lab that connects lightweight QEMU VMs across ARM64 and x86_64 platforms with TAP/VXLAN networking, shared host data, and a Flask-based QMP dashboard.
-
-### [Container Orchestration](https://github.com/ManiAm/container-orchestration)
-
-*(Coming soon)*
 
 
 ## Routing and Forwarding
@@ -318,6 +318,9 @@ A guide to web server architecture — how servers, gateway interfaces, reverse 
 
 *(Coming soon)*
 
+
+## Backend Architecture
+
 ### [Microservice Architecture](xxx)
 
 *(Coming soon)*
@@ -326,12 +329,12 @@ A guide to web server architecture — how servers, gateway interfaces, reverse 
 
 A demonstration and comparison of different rate-limiting algorithms (token bucket, leaky bucket, fixed window, sliding window, etc.) with easy-to-use decorators and middleware for applying limits to Flask endpoints.
 
-### [Network Programming](xxx)
+### [Container Orchestration](https://github.com/ManiAm/container-orchestration)
 
 *(Coming soon)*
 
 
-## Messaging and Microservices
+## Messaging and Task Queues
 
 ### [Message Brokers](xxx)
 
@@ -342,10 +345,6 @@ A demonstration and comparison of different rate-limiting algorithms (token buck
 *(Coming soon)*
 
 ### [Celery](xxx)
-
-*(Coming soon)*
-
-### [Microservices](xxx)
 
 *(Coming soon)*
 
