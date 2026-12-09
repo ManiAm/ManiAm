@@ -310,21 +310,21 @@ A beginner-friendly guide to HTTP: how the Web works, how messages flow, and how
 
 A guide to web server architecture — how servers, gateway interfaces, reverse proxies, and load balancers work together to deliver web applications and web services.
 
-### [Web Applications](xxx)
+### [Web Applications](https://github.com/ManiAm/web-applications)
 
 *(Coming soon)*
 
-### [Web APIs](xxx)
-
-*(Coming soon)*
-
-### [Network Programming](xxx)
+### [Web Services](https://github.com/ManiAm/web-services)
 
 *(Coming soon)*
 
 ### [Rate-Limiter](https://github.com/ManiAm/rate-limiter)
 
 A demonstration and comparison of different rate-limiting algorithms (token bucket, leaky bucket, fixed window, sliding window, etc.) with easy-to-use decorators and middleware for applying limits to Flask endpoints.
+
+### [Network Programming](xxx)
+
+*(Coming soon)*
 
 
 ## Messaging and Microservices
