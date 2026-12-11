@@ -312,11 +312,15 @@ A guide to web server architecture — how servers, gateway interfaces, reverse 
 
 ### [Web Applications](https://github.com/ManiAm/web-applications)
 
-*(Coming soon)*
+A beginner-friendly guide to building and securing web applications with Python Flask — from routing and templates to cookies, sessions, authentication, and browser security.
 
 ### [Web Services](https://github.com/ManiAm/web-services)
 
 *(Coming soon)*
+
+### [Rate-Limiter](https://github.com/ManiAm/rate-limiter)
+
+A demonstration and comparison of different rate-limiting algorithms.
 
 
 ## Backend Architecture
@@ -324,10 +328,6 @@ A guide to web server architecture — how servers, gateway interfaces, reverse 
 ### [Microservice Architecture](xxx)
 
 *(Coming soon)*
-
-### [Rate-Limiter](https://github.com/ManiAm/rate-limiter)
-
-A demonstration and comparison of different rate-limiting algorithms (token bucket, leaky bucket, fixed window, sliding window, etc.) with easy-to-use decorators and middleware for applying limits to Flask endpoints.
 
 ### [Container Orchestration](https://github.com/ManiAm/container-orchestration)
 
