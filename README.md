@@ -42,6 +42,10 @@ A hands-on primer on Bash — covering shell fundamentals, scripting patterns, p
 
 A comparative guide to build systems — Make, CMake, and Bazel — covering dependency models, build graphs, caching, and when to use each.
 
+### [Data Serialization and Configuration Formats](https://github.com/ManiAm/data-serialization-and-configuration-formats)
+
+A guide to data serialization and configuration formats: INI, XML, JSON, YAML, TOML, validation, and Protocol Buffers.
+
 
 ## System Programming
 
