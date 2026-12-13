@@ -327,20 +327,9 @@ A beginner-friendly guide to building and securing web applications with Python 
 A demonstration and comparison of different rate-limiting algorithms.
 
 
-## Backend Architecture
-
-### [Microservice Architecture](xxx)
-
-*(Coming soon)*
-
-### [Container Orchestration](https://github.com/ManiAm/container-orchestration)
-
-*(Coming soon)*
-
-
 ## Messaging and Task Queues
 
-### [Message Brokers](xxx)
+### [RabbitMQ](xxx)
 
 *(Coming soon)*
 
@@ -352,16 +341,24 @@ A demonstration and comparison of different rate-limiting algorithms.
 
 *(Coming soon)*
 
+### [DataSpider](https://github.com/ManiAm/DataSpider)
 
-## Web Services and Backend Engineering
+A distributed web scraping platform that uses gRPC for task submission, Celery for asynchronous task processing, and Elasticsearch for indexing scraped content. Supports real-time content search.
+
+
+## Backend Architecture
+
+### [Microservice Architecture](xxx)
+
+*(Coming soon)*
+
+### [Container Orchestration](https://github.com/ManiAm/container-orchestration)
+
+*(Coming soon)*
 
 ### [Video2Audio](https://github.com/ManiAm/Video2Audio)
 
 A microservice-based web application that enables users to upload video files and automatically extract the corresponding audio track.
-
-### [DataSpider](https://github.com/ManiAm/DataSpider)
-
-A distributed web scraping platform that uses gRPC for task submission, Celery for asynchronous task processing, and Elasticsearch for indexing scraped content. Supports real-time content search.
 
 
 ## Media Applications
