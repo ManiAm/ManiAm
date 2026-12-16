@@ -369,7 +369,11 @@ A distributed web scraping platform that uses gRPC for task submission, Celery f
 A microservice-based web application that enables users to upload video files and automatically extract the corresponding audio track.
 
 
-## Media Applications
+## Web Applications
+
+### [Bay Area High School Explorer](https://github.com/ManiAm/bay-area-school-rankings)
+
+An interactive map and ranking of 610+ high schools across nine San Francisco Bay Area counties, with district boundaries, city/county rankings, and filterable school profiles built from official California Department of Education data.
 
 ### [MoviePulse](https://github.com/ManiAm/moviepulse)
 
