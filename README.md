@@ -2,7 +2,7 @@
   <a href="https://blog.homelabtech.dev/content/"><img src="pics/homelab-blog-badge.svg" alt="Homelab Blog" /></a><br>
   <img src="https://komarev.com/ghpvc/?username=ManiAm&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Public_Repos-84-blue?style=flat-square" alt="Repos" />
-  <img src="https://img.shields.io/badge/Total_Stars-140-yellow?style=flat-square" alt="Stars" /><br>
+  <img src="https://img.shields.io/badge/Total_Stars-141-yellow?style=flat-square" alt="Stars" /><br>
   <em>Networking · Infrastructure · Web · Security · AI · Homelab</em>
 </p>
 
@@ -10,7 +10,7 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [web-services](https://github.com/ManiAm/web-services) | 4 hours ago | first commit |
+| [web-services](https://github.com/ManiAm/web-services) | 15 hours ago | first commit |
 | [web-applications](https://github.com/ManiAm/web-applications) | 1 day ago | improved bcrypt doc |
 | [hypertext-transfer-protocol](https://github.com/ManiAm/hypertext-transfer-protocol) | 1 day ago | added note on modern auth approaches |
 | [web-infrastructure](https://github.com/ManiAm/web-infrastructure) | 1 day ago | clarification |
@@ -24,7 +24,7 @@
 | 1 | [VENTOS_Public](https://github.com/ManiAm/VENTOS_Public) | 59 | C++ |
 | 2 | [RAG-Mail](https://github.com/ManiAm/RAG-Mail) | 21 | Python |
 | 3 | [media-stack](https://github.com/ManiAm/media-stack) | 18 | — |
-| 4 | [raspi-ntp-server](https://github.com/ManiAm/raspi-ntp-server) | 6 | Python |
+| 4 | [raspi-ntp-server](https://github.com/ManiAm/raspi-ntp-server) | 7 | Python |
 | 5 | [Trigger-Talk](https://github.com/ManiAm/Trigger-Talk) | 5 | Python |
 
 
