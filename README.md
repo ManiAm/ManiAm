@@ -10,11 +10,11 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [web-services](https://github.com/ManiAm/web-services) | 15 hours ago | first commit |
+| [web-services](https://github.com/ManiAm/web-services) | 21 hours ago | first commit |
 | [web-applications](https://github.com/ManiAm/web-applications) | 1 day ago | improved bcrypt doc |
 | [hypertext-transfer-protocol](https://github.com/ManiAm/hypertext-transfer-protocol) | 1 day ago | added note on modern auth approaches |
-| [web-infrastructure](https://github.com/ManiAm/web-infrastructure) | 1 day ago | clarification |
-| [GNS-Sonic-Telemetry](https://github.com/ManiAm/GNS-Sonic-Telemetry) | 2 days ago | cosmetics |
+| [web-infrastructure](https://github.com/ManiAm/web-infrastructure) | 2 days ago | clarification |
+| [GNS-Sonic-Telemetry](https://github.com/ManiAm/GNS-Sonic-Telemetry) | 3 days ago | cosmetics |
 
 
 ### Most Starred
@@ -433,7 +433,11 @@ A distributed web scraping platform that uses gRPC for task submission, Celery f
 A microservice-based web application that enables users to upload video files and automatically extract the corresponding audio track.
 
 
-## Media Applications
+## Web Applications
+
+### [Bay Area High School Explorer](https://github.com/ManiAm/bay-area-school-rankings)
+
+An interactive map and ranking of 610+ high schools across nine San Francisco Bay Area counties, with district boundaries, city/county rankings, and filterable school profiles built from official California Department of Education data.
 
 ### [MoviePulse](https://github.com/ManiAm/moviepulse)
 
