@@ -320,7 +320,7 @@ A beginner-friendly guide to building and securing web applications with Python 
 
 ### [Web Services](https://github.com/ManiAm/web-services)
 
-*(Coming soon)*
+Web API styles, real-time protocols, and production practices — REST, GraphQL, gRPC, WebSockets, SSE, authentication, and testing with Python examples.
 
 ### [Rate-Limiter](https://github.com/ManiAm/rate-limiter)
 
