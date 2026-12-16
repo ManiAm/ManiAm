@@ -1,0 +1,68 @@
+<p align="center">
+  <a href="https://blog.homelabtech.dev/content/"><img src="pics/homelab-blog-badge.svg" alt="Homelab Blog" /></a><br>
+  <img src="https://komarev.com/ghpvc/?username=ManiAm&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Public_Repos-{{ total_repos }}-blue?style=flat-square" alt="Repos" />
+  <img src="https://img.shields.io/badge/Total_Stars-{{ total_stars }}-yellow?style=flat-square" alt="Stars" /><br>
+  <em>Networking · Infrastructure · Web · Security · AI · Homelab</em>
+</p>
+
+### What I'm Working On
+
+| Repo | Last Push | Last Commit |
+|------|-----------|-------------|
+{% for r in recent -%}
+| [{{ r.name }}]({{ r.url }}) | {{ r.time_ago }} | {{ r.message }} |
+{% endfor %}
+
+### Most Starred
+
+| # | Repo | Stars | Language |
+|---|------|-------|----------|
+{% for r in top_starred -%}
+| {{ loop.index }} | [{{ r.name }}]({{ r.html_url }}) | {{ r.stargazers_count }} | {{ r.language or "—" }} |
+{% endfor %}
+
+### Languages Across All Repos
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManiAm&layout=compact&theme=default&hide_border=true&hide_title=true&disable_animations=true{{ '&exclude_repo=' + forked_repos if forked_repos else '' }}" alt="Top Languages" />
+
+### Contribution Streak
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ManiAm&theme=default&hide_border=true&disable_animations=true" alt="GitHub Streak" />
+
+{% if blog_posts -%}
+### Latest Blog Posts
+
+{% for p in blog_posts -%}
+- [{{ p.title }}]({{ p.link }}){% if p.date %} — *{{ p.date }}*{% endif %}
+
+{% endfor %}
+{% endif -%}
+
+### Roadmap
+
+| Project | Status |
+|---------|--------|
+{% for c in coming_soon -%}
+{% if c.status == "in_progress" -%}
+| {{ c.name }} | In progress ({{ c.commits }} commit{{ "s" if c.commits != 1 }}) |
+{% else -%}
+| {{ c.name }} | Queued |
+{% endif -%}
+{% endfor %}
+
+### Tech Stack
+
+{{ tech_stack }}
+
+---
+
+{{ catalog }}
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ManiAm/ManiAm/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ManiAm/ManiAm/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/ManiAm/ManiAm/output/github-snake.svg" />
+</picture>
