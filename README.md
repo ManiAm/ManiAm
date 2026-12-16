@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://blog.homelabtech.dev/content/"><img src="pics/homelab-blog-badge.svg" alt="Homelab Blog" /></a><br>
   <img src="https://komarev.com/ghpvc/?username=ManiAm&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Public_Repos-84-blue?style=flat-square" alt="Repos" />
+  <img src="https://img.shields.io/badge/Public_Repos-85-blue?style=flat-square" alt="Repos" />
   <img src="https://img.shields.io/badge/Total_Stars-141-yellow?style=flat-square" alt="Stars" /><br>
   <em>Networking · Infrastructure · Web · Security · AI · Homelab</em>
 </p>
@@ -10,11 +10,11 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
+| [bay-area-school-ranking](https://github.com/ManiAm/bay-area-school-ranking) | 5 minutes ago | first commit |
 | [web-services](https://github.com/ManiAm/web-services) | 21 hours ago | first commit |
 | [web-applications](https://github.com/ManiAm/web-applications) | 1 day ago | improved bcrypt doc |
 | [hypertext-transfer-protocol](https://github.com/ManiAm/hypertext-transfer-protocol) | 1 day ago | added note on modern auth approaches |
 | [web-infrastructure](https://github.com/ManiAm/web-infrastructure) | 2 days ago | clarification |
-| [GNS-Sonic-Telemetry](https://github.com/ManiAm/GNS-Sonic-Telemetry) | 3 days ago | cosmetics |
 
 
 ### Most Starred
