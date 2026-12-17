@@ -293,11 +293,7 @@ A lightweight Telnet proxy that multiplexes a single remote session across multi
 A Klish-based, network-style command interface that exposes safe, structured lab operations through a controlled, auditable CLI.
 
 
-## Distributed Systems and Databases
-
-### [Distributed Systems Primer](xxx)
-
-*(Coming soon)*
+## Databases
 
 ### [SQL Databases](xxx)
 
@@ -337,9 +333,9 @@ A demonstration and comparison of different rate-limiting algorithms.
 
 ## Messaging and Task Queues
 
-### [RabbitMQ](xxx)
+### [RabbitMQ](https://github.com/ManiAm/RabbitMQ)
 
-*(Coming soon)*
+Learn RabbitMQ from scratch — exchanges, queues, reliability, and clusters with working Python examples.
 
 ### [Apache Kafka](xxx)
 
@@ -354,7 +350,7 @@ A demonstration and comparison of different rate-limiting algorithms.
 A distributed web scraping platform that uses gRPC for task submission, Celery for asynchronous task processing, and Elasticsearch for indexing scraped content. Supports real-time content search.
 
 
-## Backend Architecture
+## Distributed Systems and Architecture
 
 ### [Microservice Architecture](xxx)
 
@@ -367,6 +363,10 @@ A distributed web scraping platform that uses gRPC for task submission, Celery f
 ### [Video2Audio](https://github.com/ManiAm/Video2Audio)
 
 A microservice-based web application that enables users to upload video files and automatically extract the corresponding audio track.
+
+### [Distributed Systems Primer](xxx)
+
+*(Coming soon)*
 
 
 ## Web Applications
