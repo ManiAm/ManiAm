@@ -10,8 +10,8 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [bay-area-school-ranking](https://github.com/ManiAm/bay-area-school-ranking) | 2 hours ago | more fixes to methodology |
-| [web-services](https://github.com/ManiAm/web-services) | 1 day ago | first commit |
+| [web-services](https://github.com/ManiAm/web-services) | 8 hours ago | cosmetics |
+| [bay-area-school-ranking](https://github.com/ManiAm/bay-area-school-ranking) | 12 hours ago | more fixes to methodology |
 | [web-applications](https://github.com/ManiAm/web-applications) | 2 days ago | improved bcrypt doc |
 | [hypertext-transfer-protocol](https://github.com/ManiAm/hypertext-transfer-protocol) | 2 days ago | added note on modern auth approaches |
 | [web-infrastructure](https://github.com/ManiAm/web-infrastructure) | 2 days ago | clarification |
