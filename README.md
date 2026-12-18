@@ -2,15 +2,16 @@
   <a href="https://blog.homelabtech.dev/content/"><img src="pics/homelab-blog-badge.svg" alt="Homelab Blog" /></a><br>
   <img src="https://komarev.com/ghpvc/?username=ManiAm&style=flat-square" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Public_Repos-86-blue?style=flat-square" alt="Repos" />
-  <img src="https://img.shields.io/badge/Total_Stars-141-yellow?style=flat-square" alt="Stars" /><br>
-  <em>Networking · Infrastructure · Web · Security · AI · Homelab</em>
+  <img src="https://img.shields.io/badge/Total_Stars-142-yellow?style=flat-square" alt="Stars" /><br>
+  <em>Networking · AI · Data Center Fabrics · Systems Software · Switch SDK</em><br>
+  <em>Security · Infrastructure · Simulation · Web · Homelab</em>
 </p>
 
 ### What I'm Working On
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [RabbitMQ](https://github.com/ManiAm/RabbitMQ) | 14 minutes ago | first commit |
+| [RabbitMQ](https://github.com/ManiAm/RabbitMQ) | 26 minutes ago | first commit |
 | [web-services](https://github.com/ManiAm/web-services) | 1 day ago | cosmetics |
 | [bay-area-school-ranking](https://github.com/ManiAm/bay-area-school-ranking) | 1 day ago | more fixes to methodology |
 | [web-applications](https://github.com/ManiAm/web-applications) | 3 days ago | improved bcrypt doc |
