@@ -225,11 +225,11 @@ A walkthrough of SONiC architecture and internals — containerization model, se
 
 ### [SONiC Build Lab](https://github.com/ManiAm/sonic-lab-build)
 
-A step-by-step guide to building SONiC VS images from source, covering host setup, build configuration, and deployment on Proxmox, bare-metal, or cloud environments.
+*(Coming soon)*
 
 ### [SONiC Daemon Lab](https://github.com/ManiAm/sonic-lab-daemon)
 
-Developing custom SONiC containers and daemons — from Debian packaging and Docker integration to service management with supervisord.
+*(Coming soon)*
 
 
 ## SONiC Network Operations — GNS
@@ -328,7 +328,7 @@ Web API styles, real-time protocols, and production practices — REST, GraphQL,
 
 ### [Rate-Limiter](https://github.com/ManiAm/rate-limiter)
 
-A demonstration and comparison of different rate-limiting algorithms.
+*(Coming soon)*
 
 
 ## Messaging and Task Queues
@@ -371,7 +371,7 @@ A microservice-based web application that enables users to upload video files an
 
 ## Web Applications
 
-### [Bay Area High School Explorer](https://github.com/ManiAm/bay-area-school-rankings)
+### [Bay Area High School Explorer](https://github.com/ManiAm/bay-area-school-ranking)
 
 An interactive map and ranking of 610+ high schools across nine San Francisco Bay Area counties, with district boundaries, city/county rankings, and filterable school profiles built from official California Department of Education data.
 
