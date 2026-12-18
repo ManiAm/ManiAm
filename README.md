@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://blog.homelabtech.dev/content/"><img src="pics/homelab-blog-badge.svg" alt="Homelab Blog" /></a><br>
   <img src="https://komarev.com/ghpvc/?username=ManiAm&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Public_Repos-85-blue?style=flat-square" alt="Repos" />
+  <img src="https://img.shields.io/badge/Public_Repos-86-blue?style=flat-square" alt="Repos" />
   <img src="https://img.shields.io/badge/Total_Stars-141-yellow?style=flat-square" alt="Stars" /><br>
   <em>Networking · Infrastructure · Web · Security · AI · Homelab</em>
 </p>
@@ -10,11 +10,11 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [web-services](https://github.com/ManiAm/web-services) | 21 hours ago | cosmetics |
+| [RabbitMQ](https://github.com/ManiAm/RabbitMQ) | 14 minutes ago | first commit |
+| [web-services](https://github.com/ManiAm/web-services) | 1 day ago | cosmetics |
 | [bay-area-school-ranking](https://github.com/ManiAm/bay-area-school-ranking) | 1 day ago | more fixes to methodology |
 | [web-applications](https://github.com/ManiAm/web-applications) | 3 days ago | improved bcrypt doc |
 | [hypertext-transfer-protocol](https://github.com/ManiAm/hypertext-transfer-protocol) | 3 days ago | added note on modern auth approaches |
-| [web-infrastructure](https://github.com/ManiAm/web-infrastructure) | 3 days ago | clarification |
 
 
 ### Most Starred
@@ -50,14 +50,14 @@
 | NoSQL Databases | Queued |
 | Apache Kafka | Queued |
 | Celery | Queued |
+| Distributed Systems Primer | Queued |
 | Microservice Architecture | Queued |
 | Container Orchestration | Queued |
-| Distributed Systems Primer | Queued |
 
 
 ### Tech Stack
 
-[![Python](https://img.shields.io/badge/python-16_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:python) [![Sonic](https://img.shields.io/badge/sonic-15_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:sonic) [![Networking](https://img.shields.io/badge/networking-12_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:networking) [![Docker](https://img.shields.io/badge/docker-11_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:docker) [![Gns3](https://img.shields.io/badge/gns3-8_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:gns3) [![Linux](https://img.shields.io/badge/linux-8_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:linux) [![Homelab](https://img.shields.io/badge/homelab-6_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:homelab) [![Security](https://img.shields.io/badge/security-6_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:security) [![Frrouting](https://img.shields.io/badge/frrouting-5_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:frrouting) [![Llm](https://img.shields.io/badge/llm-5_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:llm) [![Flask](https://img.shields.io/badge/flask-4_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:flask) [![Redis](https://img.shields.io/badge/redis-4_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:redis) [![Rest Api](https://img.shields.io/badge/rest--api-4_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:rest-api) [![Grpc](https://img.shields.io/badge/grpc-3_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:grpc) [![Ai](https://img.shields.io/badge/ai-3_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:ai)
+[![Python](https://img.shields.io/badge/python-17_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:python) [![Sonic](https://img.shields.io/badge/sonic-15_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:sonic) [![Networking](https://img.shields.io/badge/networking-12_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:networking) [![Docker](https://img.shields.io/badge/docker-11_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:docker) [![Gns3](https://img.shields.io/badge/gns3-8_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:gns3) [![Linux](https://img.shields.io/badge/linux-8_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:linux) [![Homelab](https://img.shields.io/badge/homelab-6_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:homelab) [![Security](https://img.shields.io/badge/security-6_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:security) [![Frrouting](https://img.shields.io/badge/frrouting-5_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:frrouting) [![Llm](https://img.shields.io/badge/llm-5_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:llm) [![Flask](https://img.shields.io/badge/flask-4_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:flask) [![Redis](https://img.shields.io/badge/redis-4_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:redis) [![Rest Api](https://img.shields.io/badge/rest--api-4_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:rest-api) [![Grpc](https://img.shields.io/badge/grpc-3_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:grpc) [![Ai](https://img.shields.io/badge/ai-3_repos-blue?style=flat-square)](https://github.com/ManiAm?tab=repositories&q=topic:ai)
 
 ---
 
@@ -415,11 +415,11 @@ A distributed web scraping platform that uses gRPC for task submission, Celery f
 
 ## Distributed Systems and Architecture
 
-### [Microservice Architecture](xxx)
+### [Distributed Systems Primer](xxx)
 
 *(Coming soon)*
 
-### [Container Orchestration](https://github.com/ManiAm/container-orchestration)
+### [Microservice Architecture](xxx)
 
 *(Coming soon)*
 
@@ -427,7 +427,7 @@ A distributed web scraping platform that uses gRPC for task submission, Celery f
 
 A microservice-based web application that enables users to upload video files and automatically extract the corresponding audio track.
 
-### [Distributed Systems Primer](xxx)
+### [Container Orchestration](https://github.com/ManiAm/container-orchestration)
 
 *(Coming soon)*
 
