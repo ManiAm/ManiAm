@@ -352,11 +352,11 @@ A distributed web scraping platform that uses gRPC for task submission, Celery f
 
 ## Distributed Systems and Architecture
 
-### [Microservice Architecture](xxx)
+### [Distributed Systems Primer](xxx)
 
 *(Coming soon)*
 
-### [Container Orchestration](https://github.com/ManiAm/container-orchestration)
+### [Microservice Architecture](xxx)
 
 *(Coming soon)*
 
@@ -364,7 +364,7 @@ A distributed web scraping platform that uses gRPC for task submission, Celery f
 
 A microservice-based web application that enables users to upload video files and automatically extract the corresponding audio track.
 
-### [Distributed Systems Primer](xxx)
+### [Container Orchestration](https://github.com/ManiAm/container-orchestration)
 
 *(Coming soon)*
 
