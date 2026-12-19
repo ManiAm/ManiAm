@@ -40,18 +40,6 @@
 {% endfor %}
 {% endif -%}
 
-### Roadmap
-
-| Project | Status |
-|---------|--------|
-{% for c in coming_soon -%}
-{% if c.status == "in_progress" -%}
-| {{ c.name }} | In progress ({{ c.commits }} commit{{ "s" if c.commits != 1 }}) |
-{% else -%}
-| {{ c.name }} | Queued |
-{% endif -%}
-{% endfor %}
-
 ### Tech Stack
 
 {{ tech_stack }}
