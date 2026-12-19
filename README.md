@@ -11,7 +11,7 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [RabbitMQ](https://github.com/ManiAm/RabbitMQ) | 16 hours ago | added federation concept |
+| [RabbitMQ](https://github.com/ManiAm/RabbitMQ) | 22 hours ago | added federation concept |
 | [web-services](https://github.com/ManiAm/web-services) | 2 days ago | cosmetics |
 | [bay-area-school-ranking](https://github.com/ManiAm/bay-area-school-ranking) | 2 days ago | more fixes to methodology |
 | [web-applications](https://github.com/ManiAm/web-applications) | 4 days ago | improved bcrypt doc |
@@ -36,28 +36,6 @@
 ### Contribution Streak
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ManiAm&theme=default&hide_border=true&disable_animations=true" alt="GitHub Streak" />
-
-### Roadmap
-
-| Project | Status |
-|---------|--------|
-| C Language | Queued |
-| C++ Language | Queued |
-| Network Programming | Queued |
-| Security Primer | Queued |
-| Software-Defined Networking (SDN) | Queued |
-| AI Network Architecture | Queued |
-| SONiC Build Lab | Queued |
-| SONiC Daemon Lab | Queued |
-| SQL Databases | Queued |
-| NoSQL Databases | Queued |
-| Rate-Limiter | Queued |
-| Apache Kafka | Queued |
-| Celery | Queued |
-| Distributed Systems Primer | Queued |
-| Microservice Architecture | Queued |
-| Container Orchestration | Queued |
-
 
 ### Tech Stack
 
