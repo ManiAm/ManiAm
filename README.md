@@ -11,7 +11,7 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [web-services](https://github.com/ManiAm/web-services) | 18 hours ago | added link |
+| [web-services](https://github.com/ManiAm/web-services) | 1 day ago | added link |
 | [RabbitMQ](https://github.com/ManiAm/RabbitMQ) | 1 week ago | added federation concept |
 | [bay-area-school-ranking](https://github.com/ManiAm/bay-area-school-ranking) | 1 week ago | more fixes to methodology |
 | [web-applications](https://github.com/ManiAm/web-applications) | 1 week ago | improved bcrypt doc |
