@@ -295,11 +295,11 @@ A Klish-based, network-style command interface that exposes safe, structured lab
 
 ## Databases
 
-### [SQL Databases](xxx)
+### [Relational Databases](https://github.com/ManiAm/relational-databases)
 
-*(Coming soon)*
+A comprehensive guide to relational databases covering SQL fundamentals, PostgreSQL, transactions, performance, scaling, replication, partitioning, and Python integration with SQLAlchemy.
 
-### [NoSQL Databases](xxx)
+### [Non-Relational Databases](xxx)
 
 *(Coming soon)*
 
