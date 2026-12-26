@@ -31,7 +31,7 @@
 
 ### Languages Across All Repos
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManiAm&layout=compact&theme=default&hide_border=true&hide_title=true&disable_animations=true&exclude_repo=inet" alt="Top Languages" />
+<img src="pics/top-languages.svg" alt="Top Languages" />
 
 ### Contribution Streak
 

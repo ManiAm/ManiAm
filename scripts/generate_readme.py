@@ -35,6 +35,49 @@ BLOG_POSTS_COUNT = 5
 REPO_ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE_DIR = REPO_ROOT / "templates"
 OUTPUT_FILE = REPO_ROOT / "README.md"
+PICS_DIR = REPO_ROOT / "pics"
+
+# GitHub's official language colours (linguist)
+LANG_COLORS = {
+    "Python": "#3572A5",
+    "C++": "#f34b7d",
+    "C": "#555555",
+    "Shell": "#89e051",
+    "JavaScript": "#f1e05a",
+    "TypeScript": "#2b7489",
+    "HTML": "#e34c26",
+    "CSS": "#563d7c",
+    "Dockerfile": "#384d54",
+    "Go": "#00ADD8",
+    "Rust": "#dea584",
+    "Java": "#b07219",
+    "Ruby": "#701516",
+    "Makefile": "#427819",
+    "Jinja": "#a52a22",
+    "Jupyter Notebook": "#DA5B0B",
+    "HCL": "#844fba",
+    "CMake": "#DA3434",
+    "Nix": "#7e7eff",
+    "TeX": "#3D6117",
+    "Vue": "#41b883",
+    "Svelte": "#ff3e00",
+    "Kotlin": "#A97BFF",
+    "Swift": "#F05138",
+    "PHP": "#4F5D95",
+    "Perl": "#0298c3",
+    "Lua": "#000080",
+    "R": "#198CE7",
+    "PowerShell": "#012456",
+    "SCSS": "#c6538c",
+    "Dart": "#00B4AB",
+    "Scala": "#c22d40",
+    "Haskell": "#5e5086",
+    "Elixir": "#6e4a7e",
+    "Erlang": "#B83998",
+    "Zig": "#ec915c",
+    "Assembly": "#6E4C13",
+    "Other": "#8b8b8b",
+}
 
 
 def github_headers():
@@ -332,6 +375,77 @@ def aggregate_languages(repos):
 
 
 # ---------------------------------------------------------------------------
+# Language SVG chart (replaces the external github-readme-stats service)
+# ---------------------------------------------------------------------------
+def generate_language_svg(languages, output_path):
+    """Generate a compact stacked-bar + legend SVG that mirrors the
+    github-readme-stats ``compact`` layout.  Supports light/dark mode
+    via a ``prefers-color-scheme`` media query."""
+    if not languages:
+        return
+
+    width = 300
+    bar_h = 8
+    rx = 4
+
+    segs = []
+    x = 0.0
+    for lang in languages:
+        w = lang["percent"] / 100 * width
+        color = LANG_COLORS.get(lang["name"], LANG_COLORS["Other"])
+        segs.append({"x": x, "w": max(w, 0.5), "color": color,
+                      "name": lang["name"], "pct": lang["percent"]})
+        x += w
+
+    legend_y = bar_h + 14
+    col_w = width / 2
+    row_h = 18
+    n_rows = (len(segs) + 1) // 2
+    total_h = legend_y + n_rows * row_h + 2
+
+    lines = [
+        f'<svg width="{width}" height="{total_h}" '
+        f'viewBox="0 0 {width} {total_h}" fill="none" '
+        f'xmlns="http://www.w3.org/2000/svg">',
+        "  <style>",
+        '    .lang { font: 11px -apple-system,BlinkMacSystemFont,'
+        '"Segoe UI",Helvetica,Arial,sans-serif; fill: #24292f; }',
+        "    @media (prefers-color-scheme: dark) {",
+        "      .lang { fill: #c9d1d9; }",
+        "    }",
+        "  </style>",
+        f'  <clipPath id="bar">',
+        f'    <rect width="{width}" height="{bar_h}" rx="{rx}"/>',
+        f"  </clipPath>",
+        f'  <g clip-path="url(#bar)">',
+    ]
+    for s in segs:
+        lines.append(
+            f'    <rect x="{s["x"]:.2f}" width="{s["w"]:.2f}" '
+            f'height="{bar_h}" fill="{s["color"]}"/>'
+        )
+    lines.append("  </g>")
+
+    for i, s in enumerate(segs):
+        col, row = i % 2, i // 2
+        lx = col * col_w
+        ly = legend_y + row * row_h
+        lines.append(
+            f'  <circle cx="{lx + 5}" cy="{ly + 5.5}" r="5" '
+            f'fill="{s["color"]}"/>'
+        )
+        lines.append(
+            f'  <text x="{lx + 14}" y="{ly + 9.5}" class="lang">'
+            f'{s["name"]} {s["pct"]}%</text>'
+        )
+
+    lines.append("</svg>")
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text("\n".join(lines))
+
+
+# ---------------------------------------------------------------------------
 # Random spotlight
 # ---------------------------------------------------------------------------
 def pick_spotlight(repos):
@@ -399,6 +513,9 @@ def main():
     # --- Languages ----------------------------------------------------
     print("📊 Aggregating languages...")
     languages = aggregate_languages(owned)
+
+    print("🎨 Generating language chart SVG...")
+    generate_language_svg(languages, PICS_DIR / "top-languages.svg")
 
     # --- Tech stack ---------------------------------------------------
     print("🛠️  Building tech stack from tags...")
