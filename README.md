@@ -11,8 +11,8 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [relational-databases](https://github.com/ManiAm/relational-databases) | 1 minute ago | first commit |
-| [web-services](https://github.com/ManiAm/web-services) | 23 hours ago | added more expalantion for pagination |
+| [relational-databases](https://github.com/ManiAm/relational-databases) | 8 hours ago | first commit |
+| [web-services](https://github.com/ManiAm/web-services) | 1 day ago | added more expalantion for pagination |
 | [RabbitMQ](https://github.com/ManiAm/RabbitMQ) | 1 week ago | added federation concept |
 | [bay-area-school-ranking](https://github.com/ManiAm/bay-area-school-ranking) | 1 week ago | more fixes to methodology |
 | [web-applications](https://github.com/ManiAm/web-applications) | 1 week ago | improved bcrypt doc |
