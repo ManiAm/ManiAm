@@ -9,16 +9,16 @@
     <rect width="300" height="8" rx="4"/>
   </clipPath>
   <g clip-path="url(#bar)">
-    <rect x="0.00" width="183.00" height="8" fill="#3572A5"/>
-    <rect x="183.00" width="45.00" height="8" fill="#89e051"/>
-    <rect x="228.00" width="15.00" height="8" fill="#f34b7d"/>
-    <rect x="243.00" width="15.00" height="8" fill="#f1e05a"/>
-    <rect x="258.00" width="15.00" height="8" fill="#427819"/>
-    <rect x="273.00" width="9.00" height="8" fill="#555555"/>
-    <rect x="282.00" width="15.00" height="8" fill="#8b8b8b"/>
+    <rect x="0.00" width="186.00" height="8" fill="#3572A5"/>
+    <rect x="186.00" width="45.00" height="8" fill="#89e051"/>
+    <rect x="231.00" width="15.00" height="8" fill="#f34b7d"/>
+    <rect x="246.00" width="15.00" height="8" fill="#f1e05a"/>
+    <rect x="261.00" width="15.00" height="8" fill="#427819"/>
+    <rect x="276.00" width="9.00" height="8" fill="#555555"/>
+    <rect x="285.00" width="15.00" height="8" fill="#8b8b8b"/>
   </g>
   <circle cx="5.0" cy="27.5" r="5" fill="#3572A5"/>
-  <text x="14.0" y="31.5" class="lang">Python 61%</text>
+  <text x="14.0" y="31.5" class="lang">Python 62%</text>
   <circle cx="155.0" cy="27.5" r="5" fill="#89e051"/>
   <text x="164.0" y="31.5" class="lang">Shell 15%</text>
   <circle cx="5.0" cy="45.5" r="5" fill="#f34b7d"/>
