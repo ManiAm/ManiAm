@@ -299,7 +299,7 @@ A Klish-based, network-style command interface that exposes safe, structured lab
 
 A comprehensive guide to relational databases covering SQL fundamentals, PostgreSQL, transactions, performance, scaling, replication, partitioning, and Python integration with SQLAlchemy.
 
-### [Non-Relational Databases](xxx)
+### [NoSQL Databases](https://github.com/ManiAm/nosql-databases)
 
 *(Coming soon)*
 
