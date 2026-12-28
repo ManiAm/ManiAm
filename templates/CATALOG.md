@@ -303,7 +303,7 @@ A comprehensive guide to relational databases covering SQL fundamentals, Postgre
 
 *(Coming soon)*
 
-### [Redis Database](https://github.com/ManiAm/sonic-lab-redis)
+### [Redis Database](https://github.com/ManiAm/redis-database)
 
 A structured reference for Redis — covering data types, persistence, transactions, Lua scripting, pub/sub, replication, and Python client usage.
 
