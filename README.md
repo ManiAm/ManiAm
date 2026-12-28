@@ -11,11 +11,11 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [relational-databases](https://github.com/ManiAm/relational-databases) | 3 minutes ago | added binary storage |
-| [storage-and-file-systems](https://github.com/ManiAm/storage-and-file-systems) | 1 hour ago | improved fs doc |
-| [web-applications](https://github.com/ManiAm/web-applications) | 7 hours ago | added link to db project |
-| [web-services](https://github.com/ManiAm/web-services) | 1 day ago | added more expalantion for pagination |
-| [RabbitMQ](https://github.com/ManiAm/RabbitMQ) | 1 week ago | added federation concept |
+| [redis-database](https://github.com/ManiAm/redis-database) | 1 minute ago | added link |
+| [relational-databases](https://github.com/ManiAm/relational-databases) | 2 hours ago | added binary storage |
+| [storage-and-file-systems](https://github.com/ManiAm/storage-and-file-systems) | 4 hours ago | improved fs doc |
+| [web-applications](https://github.com/ManiAm/web-applications) | 10 hours ago | added link to db project |
+| [web-services](https://github.com/ManiAm/web-services) | 2 days ago | added more expalantion for pagination |
 
 
 ### Most Starred
@@ -344,7 +344,7 @@ A Klish-based, network-style command interface that exposes safe, structured lab
 
 A comprehensive guide to relational databases covering SQL fundamentals, PostgreSQL, transactions, performance, scaling, replication, partitioning, and Python integration with SQLAlchemy.
 
-### [Non-Relational Databases](xxx)
+### [NoSQL Databases](https://github.com/ManiAm/nosql-databases)
 
 *(Coming soon)*
 
