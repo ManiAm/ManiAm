@@ -11,10 +11,10 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [relational-databases](https://github.com/ManiAm/relational-databases) | 1 hour ago | added CockroachDB doc |
-| [data-serialization-and-configuration-formats](https://github.com/ManiAm/data-serialization-and-configuration-formats) | 7 hours ago | cosmetics |
-| [storage-and-file-systems](https://github.com/ManiAm/storage-and-file-systems) | 11 hours ago | re-org |
-| [redis-database](https://github.com/ManiAm/redis-database) | 21 hours ago | added link |
+| [relational-databases](https://github.com/ManiAm/relational-databases) | 8 hours ago | cosmetics |
+| [data-serialization-and-configuration-formats](https://github.com/ManiAm/data-serialization-and-configuration-formats) | 18 hours ago | cosmetics |
+| [storage-and-file-systems](https://github.com/ManiAm/storage-and-file-systems) | 22 hours ago | re-org |
+| [redis-database](https://github.com/ManiAm/redis-database) | 1 day ago | added link |
 | [web-applications](https://github.com/ManiAm/web-applications) | 1 day ago | added link to db project |
 
 
