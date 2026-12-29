@@ -11,11 +11,11 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [storage-and-file-systems](https://github.com/ManiAm/storage-and-file-systems) | 1 hour ago | re-org |
-| [redis-database](https://github.com/ManiAm/redis-database) | 11 hours ago | added link |
-| [relational-databases](https://github.com/ManiAm/relational-databases) | 14 hours ago | added binary storage |
-| [web-applications](https://github.com/ManiAm/web-applications) | 22 hours ago | added link to db project |
-| [web-services](https://github.com/ManiAm/web-services) | 2 days ago | added more expalantion for pagination |
+| [relational-databases](https://github.com/ManiAm/relational-databases) | 1 hour ago | added CockroachDB doc |
+| [data-serialization-and-configuration-formats](https://github.com/ManiAm/data-serialization-and-configuration-formats) | 7 hours ago | cosmetics |
+| [storage-and-file-systems](https://github.com/ManiAm/storage-and-file-systems) | 11 hours ago | re-org |
+| [redis-database](https://github.com/ManiAm/redis-database) | 21 hours ago | added link |
+| [web-applications](https://github.com/ManiAm/web-applications) | 1 day ago | added link to db project |
 
 
 ### Most Starred
