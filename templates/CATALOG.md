@@ -21,6 +21,21 @@ Linux init systems — from the kernel-to-userspace handoff and SysV init to sys
 A beginner-friendly guide to Linux package management covering dpkg, APT, RPM, DNF, and building .deb/.rpm packages from source.
 
 
+## System Programming
+
+### [C Language](https://github.com/ManiAm/primer-c)
+
+*(Coming soon)*
+
+### [C++ Language](https://github.com/ManiAm/primer-cpp)
+
+*(Coming soon)*
+
+### [Network Programming](xxx)
+
+*(Coming soon)*
+
+
 ## Tools and Environment
 
 ### [Terminal Primer](https://github.com/ManiAm/primer-terminal)
@@ -38,21 +53,6 @@ A comparative guide to build systems — Make, CMake, and Bazel — covering dep
 ### [Data Serialization and Configuration Formats](https://github.com/ManiAm/data-serialization-and-configuration-formats)
 
 A guide to data serialization and configuration formats: INI, XML, JSON, YAML, TOML, validation, and Protocol Buffers.
-
-
-## System Programming
-
-### [C Language](https://github.com/ManiAm/primer-c)
-
-*(Coming soon)*
-
-### [C++ Language](https://github.com/ManiAm/primer-cpp)
-
-*(Coming soon)*
-
-### [Network Programming](xxx)
-
-*(Coming soon)*
 
 
 ## CI/CD and Build Tooling
