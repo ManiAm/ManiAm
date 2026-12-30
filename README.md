@@ -11,11 +11,11 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [relational-databases](https://github.com/ManiAm/relational-databases) | 8 hours ago | cosmetics |
-| [data-serialization-and-configuration-formats](https://github.com/ManiAm/data-serialization-and-configuration-formats) | 18 hours ago | cosmetics |
-| [storage-and-file-systems](https://github.com/ManiAm/storage-and-file-systems) | 22 hours ago | re-org |
+| [linux-kernel](https://github.com/ManiAm/linux-kernel) | 5 hours ago | added external links |
+| [relational-databases](https://github.com/ManiAm/relational-databases) | 6 hours ago | small clarification |
+| [data-serialization-and-configuration-formats](https://github.com/ManiAm/data-serialization-and-configuration-formats) | 1 day ago | cosmetics |
+| [storage-and-file-systems](https://github.com/ManiAm/storage-and-file-systems) | 1 day ago | re-org |
 | [redis-database](https://github.com/ManiAm/redis-database) | 1 day ago | added link |
-| [web-applications](https://github.com/ManiAm/web-applications) | 1 day ago | added link to db project |
 
 
 ### Most Starred
@@ -66,6 +66,21 @@ Linux init systems — from the kernel-to-userspace handoff and SysV init to sys
 A beginner-friendly guide to Linux package management covering dpkg, APT, RPM, DNF, and building .deb/.rpm packages from source.
 
 
+## System Programming
+
+### [C Language](https://github.com/ManiAm/primer-c)
+
+*(Coming soon)*
+
+### [C++ Language](https://github.com/ManiAm/primer-cpp)
+
+*(Coming soon)*
+
+### [Network Programming](xxx)
+
+*(Coming soon)*
+
+
 ## Tools and Environment
 
 ### [Terminal Primer](https://github.com/ManiAm/primer-terminal)
@@ -83,21 +98,6 @@ A comparative guide to build systems — Make, CMake, and Bazel — covering dep
 ### [Data Serialization and Configuration Formats](https://github.com/ManiAm/data-serialization-and-configuration-formats)
 
 A guide to data serialization and configuration formats: INI, XML, JSON, YAML, TOML, validation, and Protocol Buffers.
-
-
-## System Programming
-
-### [C Language](https://github.com/ManiAm/primer-c)
-
-*(Coming soon)*
-
-### [C++ Language](https://github.com/ManiAm/primer-cpp)
-
-*(Coming soon)*
-
-### [Network Programming](xxx)
-
-*(Coming soon)*
 
 
 ## CI/CD and Build Tooling
