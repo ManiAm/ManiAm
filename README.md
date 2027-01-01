@@ -11,11 +11,11 @@
 
 | Repo | Last Push | Last Commit |
 |------|-----------|-------------|
-| [hypertext-transfer-protocol](https://github.com/ManiAm/hypertext-transfer-protocol) | 19 hours ago | cosmetics |
-| [web-services](https://github.com/ManiAm/web-services) | 19 hours ago | small clarification |
-| [linux-kernel](https://github.com/ManiAm/linux-kernel) | 1 day ago | added external links |
-| [relational-databases](https://github.com/ManiAm/relational-databases) | 1 day ago | small clarification |
-| [data-serialization-and-configuration-formats](https://github.com/ManiAm/data-serialization-and-configuration-formats) | 2 days ago | cosmetics |
+| [hypertext-transfer-protocol](https://github.com/ManiAm/hypertext-transfer-protocol) | 1 day ago | cosmetics |
+| [web-services](https://github.com/ManiAm/web-services) | 1 day ago | small clarification |
+| [linux-kernel](https://github.com/ManiAm/linux-kernel) | 2 days ago | added external links |
+| [relational-databases](https://github.com/ManiAm/relational-databases) | 2 days ago | small clarification |
+| [data-serialization-and-configuration-formats](https://github.com/ManiAm/data-serialization-and-configuration-formats) | 3 days ago | cosmetics |
 
 
 ### Most Starred
